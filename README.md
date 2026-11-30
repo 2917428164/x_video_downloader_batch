@@ -1,4 +1,4 @@
-<img width="622" height="592" alt="image" src="https://github.com/user-attachments/assets/14a7fefc-5ca9-4bdb-a447-b97f9803dfde" /># x_video_downloader_batch-
+# x_video_downloader_batch
 平时用的视频下载网站一次只能下一个视频或gif，甚至有些网站只能下载视频，另一些只能下载gif，所以让grok帮我做了这么个工具。
 支持通过浏览器cookie文件下载限制级内容，自由选择清晰度，gif会以mp4格式下载。
 
